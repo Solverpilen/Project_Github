@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            // "args": [
+            //     "--summary",
+            //     "C:\\Users\\JChum\\physionet.org\\files\\chbmit\\1.0.0\\chb24\\chb24-summary.txt",
+            //     "--output",
+            //     "C:\\Users\\JChum\\physionet.org\\files\\chbmit\\1.0.0\\chb24\\chb24_full_phase_annotations.csv"
+            // ]
+            "args": [
+                "--annotation",
+                "C:\\Users\\JChum\\physionet.org\\files\\chbmit\\1.0.0\\chb02\\chb02_full_phase_annotations.csv",
+                "--edf-dir",
+                "C:\\Users\\JChum\\physionet.org\\files\\chbmit\\1.0.0\\chb02",
+                "--output",
+                "experiment_2\\sliced_eeg_segments"
+            ]
+        }
+    ]
+}
